@@ -1,0 +1,28 @@
+Quanto tempo dura a placa impressa em 3D? A evidência ainda tem lacunas. 🦷🖨️
+
+Na foto, duas placas com o mesmo design e a mesma indicação, mas fabricadas de formas diferentes: impressa em 3D e convencional prensada.
+
+Uma revisão narrativa de 2026 (Cureus) analisou a longevidade das resinas impressas na boca. O que ela mostra:
+
+🔹 A evidência vem, em sua maioria, de testes in vitro e de acompanhamento clínico curto.
+🔹 Precisão e resistência logo após a fabricação não garantem estabilidade a longo prazo.
+🔹 Na boca, saliva, variação térmica, carga mastigatória, agentes químicos e biofilme atuam ao mesmo tempo.
+🔹 O processo pesa tanto quanto a resina: composição, carga, orientação de impressão, tecnologia, lavagem e pós-cura mudam a peça final.
+🔹 Baixa conversão aumenta o monômero residual e enfraquece a rede polimérica.
+🔹 Dados de laboratório não preveem, sozinhos, o sucesso clínico.
+
+Conclusão dos autores: o sucesso a longo prazo deve ser julgado pela capacidade de manter estabilidade estrutural, mecânica, dimensional, estética e biológica, e não pelas propriedades logo após a fabricação. Faltam protocolos de envelhecimento padronizados e estudos clínicos longitudinais.
+
+⚠️ Isso não significa que a placa impressa não funcione: em DTM, a dor foi comparável à da placa convencional no curto prazo. Significa que o material, o protocolo de pós-processamento e a reavaliação do paciente importam.
+
+📚 Referências (penúltimo slide):
+Adams JV et al. Cureus. 2026. doi:10.7759/cureus.118904
+Benli M et al. Clin Oral Investig. 2023. doi:10.1007/s00784-023-05360-0
+Grymak A et al. J Prosthodont. 2022. doi:10.1111/jopr.13432
+Almansour FW et al. Cureus. 2026. doi:10.7759/cureus.105977
+
+🎓 No curso Desvendando o Bruxismo (on-line e presencial), eu ensino as placas obtidas por diferentes técnicas e como escolher a placa certa para cada paciente.
+
+👉 Quer saber mais? Mande uma mensagem no direct!
+
+#bruxismo #dtm #placaoclusal #odontologiadigital #impressao3d #odontologia #dentista
